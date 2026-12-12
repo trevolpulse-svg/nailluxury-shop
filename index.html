@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NailLuxury — Premium Nail Care & Art Supplies</title>
+    <meta name="description" content="Discover the best gel polishes, nail care routines, and professional nail tools.">
+    <meta property="og:title" content="NailLuxury — Premium Nail Care & Art Supplies">
+    <meta property="og:description" content="Discover the best gel polishes, nail care routines, and professional nail tools.">
+    <meta property="og:image" content="https://nailluxury-shop.netlify.app/images/hero-bg.jpg">
+    <meta property="og:url" content="https://nailluxury-shop.netlify.app">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/favicon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "NailLuxury",
+        "url": "https://nailluxury-shop.netlify.app",
+        "description": "Premium nail care and art supplies. Curated picks from Amazon."
+    }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <img src="images/logo.jpg" alt="NailLuxury">
+                <span class="logo-text">NailLuxury</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#categories">Categories</a>
+                <a href="#products">Shop</a>
+                <a href="#blog">Blog</a>
+                <a href="#newsletter" class="btn btn-primary" style="padding: 0.6rem 1.5rem; font-size: 0.85rem;">Free Guide</a>
+            </nav>
+            <div class="mobile-toggle" id="mobileToggle" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge"><span>✨</span> Nail Essentials 2026</div>
+                <h1>Perfect Manicure <em>Starts</em> Here</h1>
+                <p>Professional gel polishes, top-rated nail care, and trendy accessories. Curated picks from Amazon with worldwide shipping.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary"> Shop Catalog</a>
+                    <a href="#newsletter" class="btn btn-outline">💌 Free Nail Guide</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item"><h3 id="productCount">37</h3><p>Hand-picked products</p></div>
+                    <div class="stat-item"><h3>4</h3><p>Categories</p></div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-img"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST SECTION -->
+    <section class="section trust-section">
+        <div class="section-header fade-in">
+            <span class="section-label">Why Trust Us</span>
+            <h2>Why Shop With NailLuxury</h2>
+        </div>
+        <div class="trust-grid">
+            <div class="trust-item fade-in">
+                <div class="trust-icon">🧪</div>
+                <h3>Hand-Picked</h3>
+                <p>Every product is selected by hand from the Amazon catalog for quality and value.</p>
+            </div>
+            <div class="trust-item fade-in">
+                <div class="trust-icon">⭐</div>
+                <h3>Top-Rated Only</h3>
+                <p>We focus on well-reviewed products from trusted brands.</p>
+            </div>
+            <div class="trust-item fade-in">
+                <div class="trust-icon"></div>
+                <h3>Check the Latest Price</h3>
+                <p>Prices change often, so every button takes you to the live Amazon page.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories">
+        <div class="section-header fade-in">
+            <span class="section-label">Shop by Category</span>
+            <h2>Browse Amazon Collections</h2>
+            <p>Jump directly to curated Amazon pages for every nail need.</p>
+        </div>
+        <div class="categories-grid" id="categoriesGrid"></div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section products-section" id="products">
+        <div class="section-header fade-in">
+            <span class="section-label">Our Picks</span>
+            <h2>Shop by Category</h2>
+            <p>Hand-selected products organized for easy browsing.</p>
+        </div>
+        <div class="products-filter fade-in">
+            <button class="filter-btn active" onclick="filterProducts('all')">All</button>
+            <button class="filter-btn" onclick="filterProducts('gel-polish')">Gel Polishes</button>
+            <button class="filter-btn" onclick="filterProducts('care')">Nail Care</button>
+            <button class="filter-btn" onclick="filterProducts('tools')">Tools</button>
+            <button class="filter-btn" onclick="filterProducts('nail-art')">Nail Art</button>
+        </div>
+        <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="section" id="blog">
+        <div class="section-header fade-in">
+            <span class="section-label">Blog & Trends</span>
+            <h2>Inspiration & Guides</h2>
+            <p>Tutorials, reviews, and the latest nail trends.</p>
+        </div>
+        <div class="blog-grid" id="blogGrid"></div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="section" id="newsletter">
+        <div class="newsletter fade-in">
+            <div id="subscribeForm">
+                <h2>Get Your FREE Nail Care Checklist 💌</h2>
+                <p class="subtitle">Everything you need for salon-perfect nails at home</p>
+                <div class="benefits">
+                    <span>✅ Step-by-step nail care routine</span>
+                    <span>✅ Top 10 product picks</span>
+                    <span>✅ Weekly Amazon deals</span>
+                </div>
+                <form name="newsletter" method="POST" data-netlify="true" class="newsletter-form" netlify-honeypot="bot-field">
+                    <input type="hidden" name="form-name" value="newsletter">
+                    <input type="email" name="email" placeholder="Enter your email..." required>
+                    <button type="submit">Get Free Checklist</button>
+                </form>
+                <p class="privacy">No spam, unsubscribe anytime.</p>
+            </div>
+            <div class="subscribe-success" id="subscribeSuccess">
+                <div class="check">🎉</div>
+                <h3>You're In!</h3>
+                <p>Check your inbox for the <strong>FREE Nail Care Checklist</strong>.<br>Plus, you'll get weekly deals and nail tips every Friday!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img src="images/logo.jpg" alt="NailLuxury">
+                    <span class="logo-text">NailLuxury</span>
+                </a>
+                <p>Your trusted guide to professional nail care. We test and recommend only the best products available on Amazon.</p>
+            </div>
+            <div>
+                <h4>Categories</h4>
+                <ul id="footerCategories"></ul>
+            </div>
+            <div>
+                <h4>Useful Links</h4>
+                <ul>
+                    <li><a href="#blog">Product Reviews</a></li>
+                    <li><a href="#blog">Tutorials</a></li>
+                    <li><a href="#blog">Brand Comparisons</a></li>
+                    <li><a href="#newsletter">Free Nail Guide</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">📧 hello@nailluxury.com</a></li>
+                    <li><a href="https://www.pinterest.com/trevolpulse/" target="_blank" rel="noopener">📌 Pinterest</a></li>
+                    <li><a href="#">📸 Instagram</a></li>
+                    <li><a href="#">📱 TikTok</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 NailLuxury. All rights reserved.</span>
+            <span>Made with 💅 for nail lovers</span>
+        </div>
+        <div class="footer-disclaimer">
+            ⚠️ <strong>Affiliate Disclosure:</strong> NailLuxury is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for us to earn fees by linking to Amazon.com and affiliated sites. As an Amazon Associate, I earn from qualifying purchases.
+        </div>
+    </footer>
+
+    <!-- ARTICLE MODAL -->
+    <div class="article-modal" id="articleModal">
+        <div class="article-content">
+            <button class="article-close" onclick="closeArticle()">&times;</button>
+            <div id="articleBody"></div>
+        </div>
+    </div>
+
+    <!-- EXIT POPUP -->
+    <div class="exit-popup" id="exitPopup">
+        <div class="exit-popup-content">
+            <button class="exit-popup-close" onclick="closeExitPopup()">&times;</button>
+            <h3 style="font-family:'Playfair Display',serif; color:var(--primary); margin-bottom:1rem; font-size:1.5rem;">Wait! Don't Leave Empty-Handed 💅</h3>
+            <p style="color:var(--gray); margin-bottom:1.5rem; font-size:0.95rem;">Get our <strong>FREE Nail Care Checklist</strong> + exclusive Amazon deals!</p>
+            <a href="#newsletter" onclick="closeExitPopup()" class="btn btn-primary" style="display:block; width:100%;">Get Free Checklist</a>
+        </div>
+    </div>
+
+    <!-- MOBILE CTA -->
+    <a href="#products" class="mobile-cta">Shop Nail Supplies Now →</a>
+
+    <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="js/app.js"></script>
+</body>
+</html>

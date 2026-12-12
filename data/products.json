@@ -1,0 +1,668 @@
+[
+  {
+    "id": 1,
+    "name": "Modelones Pink Gel Nail Polish Set",
+    "category": "gel-polish",
+    "image": "images/product-1.jpg",
+    "affiliateUrl": "https://amzn.to/4mWb7t4",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 29.99,
+      "oldPrice": 39.99,
+      "rating": 4.6,
+      "reviews": 12450,
+      "badge": "choice"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Beetles Summer Gel Polish Set",
+    "category": "gel-polish",
+    "image": "images/product-2.jpg",
+    "affiliateUrl": "https://amzn.to/3QuT9S9",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 24.99,
+      "oldPrice": 34.99,
+      "rating": 4.5,
+      "reviews": 8920,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Beetles No Wipe Top & Base Coat Set",
+    "category": "gel-polish",
+    "image": "images/product-3.jpg",
+    "affiliateUrl": "https://amzn.to/4eG68dE",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 15.99,
+      "oldPrice": 22.99,
+      "rating": 4.7,
+      "reviews": 15600,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Beetles Milky White Gel Nail Polish",
+    "category": "gel-polish",
+    "image": "images/product-4.jpg",
+    "affiliateUrl": "https://amzn.to/4d1pgBH",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 12.99,
+      "oldPrice": 18.99,
+      "rating": 4.4,
+      "reviews": 6200,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Onsen Nail & Cuticle Cream w/Japanese Tsubaki",
+    "category": "care",
+    "image": "images/product-5.jpg",
+    "affiliateUrl": "https://amzn.to/4sRkafZ",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 18.99,
+      "oldPrice": 24.99,
+      "rating": 4.6,
+      "reviews": 3200,
+      "badge": "choice"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Onyx Professional Hard as Hoof Nail Cream",
+    "category": "care",
+    "image": "images/product-6.jpg",
+    "affiliateUrl": "https://amzn.to/3OEuGcE",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 8.99,
+      "oldPrice": 12.99,
+      "rating": 4.5,
+      "reviews": 18500,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Aveeno Skin Relief Repairing Hand Mask",
+    "category": "care",
+    "image": "images/product-7.jpg",
+    "affiliateUrl": "https://amzn.to/48m92QY",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 11.99,
+      "oldPrice": 15.99,
+      "rating": 4.4,
+      "reviews": 9800,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Larbois Handle Grip Nail Brush",
+    "category": "care",
+    "image": "images/product-8.jpg",
+    "affiliateUrl": "https://amzn.to/4cxMijy",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 6.99,
+      "oldPrice": 9.99,
+      "rating": 4.3,
+      "reviews": 2100,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Bliss Kiss Nail Oil Cuticle Pen",
+    "category": "care",
+    "image": "images/product-9.jpg",
+    "affiliateUrl": "https://amzn.to/4cxb17t",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 9.99,
+      "oldPrice": 13.99,
+      "rating": 4.5,
+      "reviews": 4500,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 10,
+    "name": "SUNUV UV Light for Gel Nails SUNone Pink",
+    "category": "tools",
+    "image": "images/product-10.jpg",
+    "affiliateUrl": "https://amzn.to/4cKTOGG",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 35.99,
+      "oldPrice": 49.99,
+      "rating": 4.7,
+      "reviews": 28000,
+      "badge": "choice"
+    }
+  },
+  {
+    "id": 11,
+    "name": "2026 Upgrade 116 PCS Nail Drill + UV Lamp Kit",
+    "category": "tools",
+    "image": "images/product-11.jpg",
+    "affiliateUrl": "https://amzn.to/3ONfNVf",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 89.99,
+      "oldPrice": 129.99,
+      "rating": 4.6,
+      "reviews": 5600,
+      "badge": "choice"
+    }
+  },
+  {
+    "id": 12,
+    "name": "SUPERNIGHT Cordless Electric Nail Drill",
+    "category": "tools",
+    "image": "images/product-12.jpg",
+    "affiliateUrl": "https://amzn.to/41YyZT5",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 45.99,
+      "oldPrice": 65.99,
+      "rating": 4.4,
+      "reviews": 3200,
+      "badge": ""
+    }
+  },
+  {
+    "id": 13,
+    "name": "YINYIN Cuticle Trimmer with Pusher",
+    "category": "tools",
+    "image": "images/product-13.jpg",
+    "affiliateUrl": "https://amzn.to/4vS2ALu",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 12.99,
+      "oldPrice": 17.99,
+      "rating": 4.5,
+      "reviews": 7800,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Teenitor Nail File & Buffer Set (6 pcs)",
+    "category": "tools",
+    "image": "images/product-14.jpg",
+    "affiliateUrl": "https://amzn.to/4sXzhVl",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 7.99,
+      "oldPrice": 11.99,
+      "rating": 4.3,
+      "reviews": 12000,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Artdone 31pcs Nail Art Brushes Set",
+    "category": "nail-art",
+    "image": "images/product-15.jpg",
+    "affiliateUrl": "https://amzn.to/41RCkDx",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 14.99,
+      "oldPrice": 21.99,
+      "rating": 4.6,
+      "reviews": 9200,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Artdone Metallic Nail Art Pens",
+    "category": "nail-art",
+    "image": "images/product-16.jpg",
+    "affiliateUrl": "https://amzn.to/4tQFi7H",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 11.99,
+      "oldPrice": 16.99,
+      "rating": 4.4,
+      "reviews": 4100,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 17,
+    "name": "Makartt Rhinestone Glue for Nails",
+    "category": "nail-art",
+    "image": "images/product-17.jpg",
+    "affiliateUrl": "https://amzn.to/4u9HnLy",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 8.99,
+      "oldPrice": 12.99,
+      "rating": 4.5,
+      "reviews": 6800,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 18,
+    "name": "Nail Strengthener for Peeling Nails",
+    "category": "care",
+    "image": "images/product-18.jpg",
+    "affiliateUrl": "https://amzn.to/4pL8Ulp",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 12.99,
+      "oldPrice": 16.99,
+      "rating": 4.4,
+      "reviews": 3200,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Nail Whitening Treatment",
+    "category": "care",
+    "image": "images/product-19.jpg",
+    "affiliateUrl": "https://amzn.to/4fZ4DHO",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 10.99,
+      "oldPrice": 14.99,
+      "rating": 4.3,
+      "reviews": 2800,
+      "badge": ""
+    }
+  },
+  {
+    "id": 20,
+    "name": "Cuticle Oil & Repair Balm",
+    "category": "care",
+    "image": "images/product-20.jpg",
+    "affiliateUrl": "https://amzn.to/4fCZCmZ",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 8.99,
+      "oldPrice": 12.99,
+      "rating": 4.5,
+      "reviews": 4100,
+      "badge": "choice"
+    }
+  },
+  {
+    "id": 21,
+    "name": "Biotin Vitamins for Nail Growth",
+    "category": "care",
+    "image": "images/product-21.jpg",
+    "affiliateUrl": "https://amzn.to/4x5IIo0",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 15.99,
+      "oldPrice": 19.99,
+      "rating": 4.4,
+      "reviews": 5600,
+      "badge": ""
+    }
+  },
+  {
+    "id": 22,
+    "name": "Intensive Hand Cream for Dry Cracked Skin",
+    "category": "care",
+    "image": "images/product-22.jpg",
+    "affiliateUrl": "https://amzn.to/3TrABnh",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 11.99,
+      "oldPrice": 15.99,
+      "rating": 4.6,
+      "reviews": 7200,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 23,
+    "name": "Nail Strengthening Kit for Brittle Nails",
+    "category": "care",
+    "image": "images/product-23.jpg",
+    "affiliateUrl": "https://amzn.to/4c4wSlW",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 24.99,
+      "oldPrice": 32.99,
+      "rating": 4.5,
+      "reviews": 3900,
+      "badge": ""
+    }
+  },
+  {
+    "id": 24,
+    "name": "UV LED Nail Lamp for Gel Polish",
+    "category": "tools",
+    "image": "images/product-24.jpg",
+    "affiliateUrl": "https://amzn.to/4fWk6s6",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 25.99,
+      "oldPrice": 35.99,
+      "rating": 4.5,
+      "reviews": 8900,
+      "badge": "choice"
+    }
+  },
+  {
+    "id": 25,
+    "name": "Gel Polish Remover Foil Wraps",
+    "category": "tools",
+    "image": "images/product-25.jpg",
+    "affiliateUrl": "https://amzn.to/4pLTxcy",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 9.99,
+      "oldPrice": 13.99,
+      "rating": 4.3,
+      "reviews": 4200,
+      "badge": ""
+    }
+  },
+  {
+    "id": 26,
+    "name": "Gel Manicure Starter Kit for Beginners",
+    "category": "tools",
+    "image": "images/product-26.jpg",
+    "affiliateUrl": "https://amzn.to/4wqpKse",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 39.99,
+      "oldPrice": 54.99,
+      "rating": 4.6,
+      "reviews": 6700,
+      "badge": "new"
+    }
+  },
+  {
+    "id": 27,
+    "name": "Base Coat & Top Coat Set",
+    "category": "gel-polish",
+    "image": "images/product-27.jpg",
+    "affiliateUrl": "https://amzn.to/3RiEXg1",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 14.99,
+      "oldPrice": 19.99,
+      "rating": 4.5,
+      "reviews": 5100,
+      "badge": ""
+    }
+  },
+  {
+    "id": 28,
+    "name": "Cuticle Pusher & Trimmer Tool Set",
+    "category": "tools",
+    "image": "images/product-28.jpg",
+    "affiliateUrl": "https://amzn.to/4vTQpga",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 11.99,
+      "oldPrice": 15.99,
+      "rating": 4.4,
+      "reviews": 3800,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 29,
+    "name": "Long-Lasting Top Coat",
+    "category": "gel-polish",
+    "image": "images/product-29.jpg",
+    "affiliateUrl": "https://amzn.to/4fzCbMJ",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 8.99,
+      "oldPrice": 12.99,
+      "rating": 4.6,
+      "reviews": 9200,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 30,
+    "name": "Nail Polish Color Palette Set",
+    "category": "gel-polish",
+    "image": "images/product-30.jpg",
+    "affiliateUrl": "https://amzn.to/3RF06ky",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 19.99,
+      "oldPrice": 27.99,
+      "rating": 4.4,
+      "reviews": 4500,
+      "badge": ""
+    }
+  },
+  {
+    "id": 31,
+    "name": "Trending Gel Nail Polish 2026",
+    "category": "gel-polish",
+    "image": "images/product-31.jpg",
+    "affiliateUrl": "https://amzn.to/4vYwT2b",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 12.99,
+      "oldPrice": 16.99,
+      "rating": 4.5,
+      "reviews": 3100,
+      "badge": "new"
+    }
+  },
+  {
+    "id": 32,
+    "name": "Matte & Glossy Top Coat Set",
+    "category": "gel-polish",
+    "image": "images/product-32.jpg",
+    "affiliateUrl": "https://amzn.to/4bBmr9B",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 13.99,
+      "oldPrice": 18.99,
+      "rating": 4.4,
+      "reviews": 3600,
+      "badge": ""
+    }
+  },
+  {
+    "id": 33,
+    "name": "Professional Manicure Tool Set",
+    "category": "tools",
+    "image": "images/product-33.jpg",
+    "affiliateUrl": "https://amzn.to/3TpkzKL",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 29.99,
+      "oldPrice": 39.99,
+      "rating": 4.6,
+      "reviews": 5400,
+      "badge": ""
+    }
+  },
+  {
+    "id": 34,
+    "name": "Acrylic Nail Polish Organizer Rack",
+    "category": "tools",
+    "image": "images/product-34.jpg",
+    "affiliateUrl": "https://amzn.to/45wnpA8",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 22.99,
+      "oldPrice": 29.99,
+      "rating": 4.5,
+      "reviews": 4800,
+      "badge": ""
+    }
+  },
+  {
+    "id": 35,
+    "name": "UV LED Lamp 48W for Gel Polish",
+    "category": "tools",
+    "image": "images/product-35.jpg",
+    "affiliateUrl": "https://amzn.to/3TXSVEI",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 32.99,
+      "oldPrice": 42.99,
+      "rating": 4.7,
+      "reviews": 11200,
+      "badge": "choice"
+    }
+  },
+  {
+    "id": 36,
+    "name": "Nail Care Gift Set Under $30",
+    "category": "care",
+    "image": "images/product-36.jpg",
+    "affiliateUrl": "https://amzn.to/3TtaPiw",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 29.99,
+      "oldPrice": 39.99,
+      "rating": 4.5,
+      "reviews": 4100,
+      "badge": "bestseller"
+    }
+  },
+  {
+    "id": 37,
+    "name": "At-Home Hand Spa Care Set",
+    "category": "care",
+    "image": "images/product-37.jpg",
+    "affiliateUrl": "https://amzn.to/4fJqfa1",
+    "asin": null,
+    "price": null,
+    "priceCheckedAt": null,
+    "badge": "",
+    "unverified": {
+      "price": 27.99,
+      "oldPrice": 36.99,
+      "rating": 4.4,
+      "reviews": 3300,
+      "badge": "new"
+    }
+  }
+]

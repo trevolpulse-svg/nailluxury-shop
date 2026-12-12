@@ -1,0 +1,30 @@
+[
+  {
+    "id": "gel-polish",
+    "name": "Gel Polishes",
+    "description": "500+ shades from top brands",
+    "icon": "images/category-gel.jpg",
+    "url": "https://amzn.to/42v4158"
+  },
+  {
+    "id": "care",
+    "name": "Nail Care",
+    "description": "Oils, creams & strengtheners",
+    "icon": "images/category-care.jpg",
+    "url": "https://amzn.to/4u9njJc"
+  },
+  {
+    "id": "tools",
+    "name": "Tools & Lamps",
+    "description": "Drills, lamps, brushes & forms",
+    "icon": "images/category-tools.jpg",
+    "url": "https://amzn.to/3QJFCpQ"
+  },
+  {
+    "id": "nail-art",
+    "name": "Nail Art",
+    "description": "Gems, stickers & stamping",
+    "icon": "images/category-art.jpg",
+    "url": "https://amzn.to/4vKOpI9"
+  }
+]
