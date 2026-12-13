@@ -1066,3 +1066,22 @@
 
 .price-note{max-width:900px;margin:1.5rem auto 0;text-align:center;font-size:.85rem;color:var(--gray)}
 .product-price small{font-size:.75rem;color:var(--gray)}
+
+/* ----- Shopping assistant chat widget ----- */
+#chatToggle{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:var(--primary,#d4356b);color:#fff;border:none;font-size:1.5rem;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:1000;display:flex;align-items:center;justify-content:center}
+#chatPanel{position:fixed;right:22px;bottom:92px;width:min(360px,92vw);max-height:min(560px,72vh);background:#fff;color:#222;border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden;z-index:1000}
+#chatPanel.open{display:flex}
+#chatHeader{background:var(--primary,#d4356b);color:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;font-weight:600}
+#chatHeader button{background:none;border:none;color:#fff;font-size:1.1rem;cursor:pointer}
+#chatDisclaimer{font-size:.72rem;padding:8px 14px;background:#fdf1f5;color:#884;border-bottom:1px solid #f3dbe4}
+#chatMessages{flex:1;overflow-y:auto;padding:12px 14px;display:flex;flex-direction:column;gap:10px;font-size:.92rem;line-height:1.4}
+#chatMessages .msg{max-width:88%;padding:8px 12px;border-radius:12px;white-space:pre-wrap;word-wrap:break-word}
+#chatMessages .msg.user{align-self:flex-end;background:var(--primary,#d4356b);color:#fff;border-bottom-right-radius:3px}
+#chatMessages .msg.bot{align-self:flex-start;background:#f3f1f4;border-bottom-left-radius:3px}
+#chatMessages .msg.bot a{color:var(--primary,#d4356b);font-weight:600}
+#chatMessages .msg.typing{opacity:.6;font-style:italic}
+#chatForm{display:flex;border-top:1px solid #eee;padding:8px}
+#chatInput{flex:1;border:1px solid #ddd;border-radius:20px;padding:8px 14px;font-size:.9rem}
+#chatForm button{margin-left:8px;background:var(--primary,#d4356b);color:#fff;border:none;border-radius:20px;padding:8px 16px;cursor:pointer;font-size:.9rem}
+#chatForm button:disabled{opacity:.5;cursor:not-allowed}
+#chatLimitNote{font-size:.75rem;color:#886;padding:4px 14px 10px;text-align:center}
