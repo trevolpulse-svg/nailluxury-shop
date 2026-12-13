@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const moduleDir = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_MODEL = 'openai/gpt-4o-mini';
 const MAX_HISTORY = 8;       // messages kept for context
 const MAX_TOKENS = 500;
@@ -14,7 +14,7 @@ const SITE_URL = 'https://nailluxury-shop.netlify.app';
 
 let PRODUCTS = [];
 try {
-  PRODUCTS = JSON.parse(readFileSync(path.join(__dirname, '../../data/products.json'), 'utf8'));
+  PRODUCTS = JSON.parse(readFileSync(path.join(moduleDir, '../../data/products.json'), 'utf8'));
 } catch (e) {
   console.error('Could not load products.json', e);
 }
