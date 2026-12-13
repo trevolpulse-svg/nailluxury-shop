@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://nailluxury-shop.netlify.app/sitemap.xml

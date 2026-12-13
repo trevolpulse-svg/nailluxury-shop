@@ -6,7 +6,7 @@
     "image": "images/product-1.jpg",
     "affiliateUrl": "https://amzn.to/4mWb7t4",
     "asin": null,
-    "price": null,
+    "price": 29.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -15,7 +15,9 @@
       "rating": 4.6,
       "reviews": 12450,
       "badge": "choice"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 2,
@@ -24,7 +26,7 @@
     "image": "images/product-2.jpg",
     "affiliateUrl": "https://amzn.to/3QuT9S9",
     "asin": null,
-    "price": null,
+    "price": 24.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -33,7 +35,9 @@
       "rating": 4.5,
       "reviews": 8920,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 3,
@@ -42,7 +46,7 @@
     "image": "images/product-3.jpg",
     "affiliateUrl": "https://amzn.to/4eG68dE",
     "asin": null,
-    "price": null,
+    "price": 15.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -51,7 +55,9 @@
       "rating": 4.7,
       "reviews": 15600,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 4,
@@ -60,7 +66,7 @@
     "image": "images/product-4.jpg",
     "affiliateUrl": "https://amzn.to/4d1pgBH",
     "asin": null,
-    "price": null,
+    "price": 12.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -69,7 +75,9 @@
       "rating": 4.4,
       "reviews": 6200,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 5,
@@ -78,7 +86,7 @@
     "image": "images/product-5.jpg",
     "affiliateUrl": "https://amzn.to/4sRkafZ",
     "asin": null,
-    "price": null,
+    "price": 18.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -87,7 +95,9 @@
       "rating": 4.6,
       "reviews": 3200,
       "badge": "choice"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 6,
@@ -96,7 +106,7 @@
     "image": "images/product-6.jpg",
     "affiliateUrl": "https://amzn.to/3OEuGcE",
     "asin": null,
-    "price": null,
+    "price": 8.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -105,7 +115,9 @@
       "rating": 4.5,
       "reviews": 18500,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 7,
@@ -114,7 +126,7 @@
     "image": "images/product-7.jpg",
     "affiliateUrl": "https://amzn.to/48m92QY",
     "asin": null,
-    "price": null,
+    "price": 11.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -123,7 +135,9 @@
       "rating": 4.4,
       "reviews": 9800,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 8,
@@ -132,7 +146,7 @@
     "image": "images/product-8.jpg",
     "affiliateUrl": "https://amzn.to/4cxMijy",
     "asin": null,
-    "price": null,
+    "price": 6.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -141,7 +155,9 @@
       "rating": 4.3,
       "reviews": 2100,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 9,
@@ -150,7 +166,7 @@
     "image": "images/product-9.jpg",
     "affiliateUrl": "https://amzn.to/4cxb17t",
     "asin": null,
-    "price": null,
+    "price": 9.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -159,7 +175,9 @@
       "rating": 4.5,
       "reviews": 4500,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 10,
@@ -168,7 +186,7 @@
     "image": "images/product-10.jpg",
     "affiliateUrl": "https://amzn.to/4cKTOGG",
     "asin": null,
-    "price": null,
+    "price": 35.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -177,7 +195,9 @@
       "rating": 4.7,
       "reviews": 28000,
       "badge": "choice"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 11,
@@ -186,7 +206,7 @@
     "image": "images/product-11.jpg",
     "affiliateUrl": "https://amzn.to/3ONfNVf",
     "asin": null,
-    "price": null,
+    "price": 89.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -195,7 +215,9 @@
       "rating": 4.6,
       "reviews": 5600,
       "badge": "choice"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 12,
@@ -204,7 +226,7 @@
     "image": "images/product-12.jpg",
     "affiliateUrl": "https://amzn.to/41YyZT5",
     "asin": null,
-    "price": null,
+    "price": 45.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -213,7 +235,9 @@
       "rating": 4.4,
       "reviews": 3200,
       "badge": ""
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 13,
@@ -222,7 +246,7 @@
     "image": "images/product-13.jpg",
     "affiliateUrl": "https://amzn.to/4vS2ALu",
     "asin": null,
-    "price": null,
+    "price": 12.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -231,7 +255,9 @@
       "rating": 4.5,
       "reviews": 7800,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 14,
@@ -240,7 +266,7 @@
     "image": "images/product-14.jpg",
     "affiliateUrl": "https://amzn.to/4sXzhVl",
     "asin": null,
-    "price": null,
+    "price": 7.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -249,7 +275,9 @@
       "rating": 4.3,
       "reviews": 12000,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 15,
@@ -258,7 +286,7 @@
     "image": "images/product-15.jpg",
     "affiliateUrl": "https://amzn.to/41RCkDx",
     "asin": null,
-    "price": null,
+    "price": 14.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -267,7 +295,9 @@
       "rating": 4.6,
       "reviews": 9200,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 16,
@@ -276,7 +306,7 @@
     "image": "images/product-16.jpg",
     "affiliateUrl": "https://amzn.to/4tQFi7H",
     "asin": null,
-    "price": null,
+    "price": 11.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -285,7 +315,9 @@
       "rating": 4.4,
       "reviews": 4100,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 17,
@@ -294,7 +326,7 @@
     "image": "images/product-17.jpg",
     "affiliateUrl": "https://amzn.to/4u9HnLy",
     "asin": null,
-    "price": null,
+    "price": 8.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -303,7 +335,9 @@
       "rating": 4.5,
       "reviews": 6800,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 18,
@@ -312,7 +346,7 @@
     "image": "images/product-18.jpg",
     "affiliateUrl": "https://amzn.to/4pL8Ulp",
     "asin": null,
-    "price": null,
+    "price": 12.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -321,7 +355,9 @@
       "rating": 4.4,
       "reviews": 3200,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 19,
@@ -330,7 +366,7 @@
     "image": "images/product-19.jpg",
     "affiliateUrl": "https://amzn.to/4fZ4DHO",
     "asin": null,
-    "price": null,
+    "price": 10.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -339,7 +375,9 @@
       "rating": 4.3,
       "reviews": 2800,
       "badge": ""
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 20,
@@ -348,7 +386,7 @@
     "image": "images/product-20.jpg",
     "affiliateUrl": "https://amzn.to/4fCZCmZ",
     "asin": null,
-    "price": null,
+    "price": 8.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -357,7 +395,9 @@
       "rating": 4.5,
       "reviews": 4100,
       "badge": "choice"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 21,
@@ -366,7 +406,7 @@
     "image": "images/product-21.jpg",
     "affiliateUrl": "https://amzn.to/4x5IIo0",
     "asin": null,
-    "price": null,
+    "price": 15.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -375,7 +415,9 @@
       "rating": 4.4,
       "reviews": 5600,
       "badge": ""
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 22,
@@ -384,7 +426,7 @@
     "image": "images/product-22.jpg",
     "affiliateUrl": "https://amzn.to/3TrABnh",
     "asin": null,
-    "price": null,
+    "price": 11.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -393,7 +435,9 @@
       "rating": 4.6,
       "reviews": 7200,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 23,
@@ -402,7 +446,7 @@
     "image": "images/product-23.jpg",
     "affiliateUrl": "https://amzn.to/4c4wSlW",
     "asin": null,
-    "price": null,
+    "price": 24.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -411,7 +455,9 @@
       "rating": 4.5,
       "reviews": 3900,
       "badge": ""
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 24,
@@ -420,7 +466,7 @@
     "image": "images/product-24.jpg",
     "affiliateUrl": "https://amzn.to/4fWk6s6",
     "asin": null,
-    "price": null,
+    "price": 25.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -429,7 +475,9 @@
       "rating": 4.5,
       "reviews": 8900,
       "badge": "choice"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 25,
@@ -438,7 +486,7 @@
     "image": "images/product-25.jpg",
     "affiliateUrl": "https://amzn.to/4pLTxcy",
     "asin": null,
-    "price": null,
+    "price": 9.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -447,7 +495,9 @@
       "rating": 4.3,
       "reviews": 4200,
       "badge": ""
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 26,
@@ -456,7 +506,7 @@
     "image": "images/product-26.jpg",
     "affiliateUrl": "https://amzn.to/4wqpKse",
     "asin": null,
-    "price": null,
+    "price": 39.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -465,7 +515,9 @@
       "rating": 4.6,
       "reviews": 6700,
       "badge": "new"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 27,
@@ -474,7 +526,7 @@
     "image": "images/product-27.jpg",
     "affiliateUrl": "https://amzn.to/3RiEXg1",
     "asin": null,
-    "price": null,
+    "price": 14.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -483,7 +535,9 @@
       "rating": 4.5,
       "reviews": 5100,
       "badge": ""
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 28,
@@ -492,7 +546,7 @@
     "image": "images/product-28.jpg",
     "affiliateUrl": "https://amzn.to/4vTQpga",
     "asin": null,
-    "price": null,
+    "price": 11.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -501,7 +555,9 @@
       "rating": 4.4,
       "reviews": 3800,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 29,
@@ -510,7 +566,7 @@
     "image": "images/product-29.jpg",
     "affiliateUrl": "https://amzn.to/4fzCbMJ",
     "asin": null,
-    "price": null,
+    "price": 8.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -519,7 +575,9 @@
       "rating": 4.6,
       "reviews": 9200,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 30,
@@ -528,7 +586,7 @@
     "image": "images/product-30.jpg",
     "affiliateUrl": "https://amzn.to/3RF06ky",
     "asin": null,
-    "price": null,
+    "price": 19.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -537,7 +595,9 @@
       "rating": 4.4,
       "reviews": 4500,
       "badge": ""
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 31,
@@ -546,7 +606,7 @@
     "image": "images/product-31.jpg",
     "affiliateUrl": "https://amzn.to/4vYwT2b",
     "asin": null,
-    "price": null,
+    "price": 12.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -555,7 +615,9 @@
       "rating": 4.5,
       "reviews": 3100,
       "badge": "new"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 32,
@@ -564,7 +626,7 @@
     "image": "images/product-32.jpg",
     "affiliateUrl": "https://amzn.to/4bBmr9B",
     "asin": null,
-    "price": null,
+    "price": 13.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -573,7 +635,9 @@
       "rating": 4.4,
       "reviews": 3600,
       "badge": ""
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 33,
@@ -582,7 +646,7 @@
     "image": "images/product-33.jpg",
     "affiliateUrl": "https://amzn.to/3TpkzKL",
     "asin": null,
-    "price": null,
+    "price": 29.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -591,7 +655,9 @@
       "rating": 4.6,
       "reviews": 5400,
       "badge": ""
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 34,
@@ -600,7 +666,7 @@
     "image": "images/product-34.jpg",
     "affiliateUrl": "https://amzn.to/45wnpA8",
     "asin": null,
-    "price": null,
+    "price": 22.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -609,7 +675,9 @@
       "rating": 4.5,
       "reviews": 4800,
       "badge": ""
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 35,
@@ -618,7 +686,7 @@
     "image": "images/product-35.jpg",
     "affiliateUrl": "https://amzn.to/3TXSVEI",
     "asin": null,
-    "price": null,
+    "price": 32.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -627,7 +695,9 @@
       "rating": 4.7,
       "reviews": 11200,
       "badge": "choice"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 36,
@@ -636,7 +706,7 @@
     "image": "images/product-36.jpg",
     "affiliateUrl": "https://amzn.to/3TtaPiw",
     "asin": null,
-    "price": null,
+    "price": 29.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -645,7 +715,9 @@
       "rating": 4.5,
       "reviews": 4100,
       "badge": "bestseller"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   },
   {
     "id": 37,
@@ -654,7 +726,7 @@
     "image": "images/product-37.jpg",
     "affiliateUrl": "https://amzn.to/4fJqfa1",
     "asin": null,
-    "price": null,
+    "price": 27.99,
     "priceCheckedAt": null,
     "badge": "",
     "unverified": {
@@ -663,6 +735,8 @@
       "rating": 4.4,
       "reviews": 3300,
       "badge": "new"
-    }
+    },
+    "priceApprox": true,
+    "description": ""
   }
 ]

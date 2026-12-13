@@ -1063,3 +1063,6 @@
             background: var(--primary-dark);
             transform: translateY(-3px);
         }
+
+.price-note{max-width:900px;margin:1.5rem auto 0;text-align:center;font-size:.85rem;color:var(--gray)}
+.product-price small{font-size:.75rem;color:var(--gray)}

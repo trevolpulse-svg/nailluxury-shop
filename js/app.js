@@ -1,7 +1,7 @@
 // NailLuxury front-end. Data lives in /data/*.json, edit those files, not this one.
 const CONFIG = {
-  showPrices: false,   // true only for prices you verified (set price + priceCheckedAt in products.json)
-  showRatings: false,  // ratings/reviews are unverified; keep off unless taken from Amazon
+  showPrices: true,    // approximate prices (priceApprox) are shown with a disclaimer
+  showRatings: true,   // stars only, no review counts (values are approximate)
 };
 let PRODUCTS = [], CATEGORIES = [], ARTICLES = [];
 
@@ -12,14 +12,16 @@ async function loadData() {
 
 function priceHtml(p) {
   if (!CONFIG.showPrices || p.price == null) return '';
+  const approx = p.priceApprox ? '≈' : '';
   const d = p.priceCheckedAt ? ` <small>as of ${p.priceCheckedAt}</small>` : '';
-  return `<div class="product-price"><span class="price-current">$${Number(p.price).toFixed(2)}</span>${d}</div>`;
+  return `<div class="product-price"><span class="price-current">${approx}$${Number(p.price).toFixed(2)}</span>${d}</div>`;
 }
 
 function ratingHtml(p) {
   const u = p.unverified || {};
   if (!u.rating) return '';
-  return `<div class="product-rating"><span class="stars">${'★'.repeat(Math.floor(u.rating))}${'☆'.repeat(5 - Math.floor(u.rating))}</span><span class="rating-count">(${(u.reviews||0).toLocaleString()})</span></div>`;
+  const n = Math.floor(u.rating);
+  return `<div class="product-rating"><span class="stars">${'★'.repeat(n)}${'☆'.repeat(5 - n)}</span></div>`;
 }
 
 function updateCounts() {
