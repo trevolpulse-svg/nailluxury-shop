@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NailLuxury - Stats</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+  h1 { font-size: 1.3rem; }
+  .row { display: flex; gap: 10px; margin-bottom: 1.5rem; }
+  input { flex: 1; padding: 8px 12px; border-radius: 8px; border: 1px solid #999; }
+  button { padding: 8px 16px; border-radius: 8px; border: none; background: #d4356b; color: #fff; cursor: pointer; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 1.5rem; }
+  .card { border: 1px solid #ccc3; border-radius: 10px; padding: 12px; text-align: center; }
+  .card b { display: block; font-size: 1.6rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  th, td { padding: 4px 8px; text-align: right; border-bottom: 1px solid #ccc3; }
+  th:first-child, td:first-child { text-align: left; }
+  #error { color: #c0392b; }
+</style>
+</head>
+<body>
+<h1>NailLuxury - site stats</h1>
+<div class="row">
+  <input id="key" type="password" placeholder="Admin key">
+  <button id="load">Load</button>
+</div>
+<p id="error"></p>
+<div class="cards" id="cards"></div>
+<table id="table"></table>
+
+<script>
+(function () {
+  const keyInput = document.getElementById('key');
+  const saved = sessionStorage.getItem('nl_admin_key');
+  if (saved) keyInput.value = saved;
+
+  async function load() {
+    const key = keyInput.value.trim();
+    document.getElementById('error').textContent = '';
+    if (!key) return;
+    sessionStorage.setItem('nl_admin_key', key);
+    try {
+      const res = await fetch('/.netlify/functions/stats?key=' + encodeURIComponent(key));
+      const data = await res.json();
+      if (!res.ok) { document.getElementById('error').textContent = data.error || 'Error'; return; }
+      render(data);
+    } catch (e) {
+      document.getElementById('error').textContent = 'Could not load stats.';
+    }
+  }
+
+  function render(data) {
+    const cards = document.getElementById('cards');
+    cards.innerHTML = `
+      <div class="card"><b>${data.totals.visit || 0}</b>Visits (all time)</div>
+      <div class="card"><b>${data.totals.chat_open || 0}</b>Chat opened</div>
+      <div class="card"><b>${data.totals.chat_message || 0}</b>Chat messages</div>
+      <div class="card"><b>${data.subscribersTotal || 0}</b>Subscribers</div>
+    `;
+    const table = document.getElementById('table');
+    const rows = data.days.map((d) => `<tr><td>${d}</td><td>${data.byDay[d].visit||0}</td><td>${data.byDay[d].chat_open||0}</td><td>${data.byDay[d].chat_message||0}</td><td>${data.byDaySubs[d]||0}</td></tr>`).join('');
+    table.innerHTML = `<tr><th>Day</th><th>Visits</th><th>Chat opens</th><th>Chat msgs</th><th>New subs</th></tr>${rows}`;
+  }
+
+  document.getElementById('load').addEventListener('click', load);
+  keyInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') load(); });
+  if (saved) load();
+})();
+</script>
+</body>
+</html>

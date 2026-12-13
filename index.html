@@ -25,7 +25,6 @@
     </script>
     <link rel="stylesheet" href="css/style.css">
 </head>
-</head>
 <body>
 
     <!-- HEADER -->
@@ -143,8 +142,7 @@
                     <span>✅ Top 10 product picks</span>
                     <span>✅ Weekly Amazon deals</span>
                 </div>
-                <form name="newsletter" method="POST" data-netlify="true" class="newsletter-form" netlify-honeypot="bot-field">
-                    <input type="hidden" name="form-name" value="newsletter">
+                <form name="newsletter" class="newsletter-form">
                     <input type="email" name="email" placeholder="Enter your email..." required>
                     <button type="submit">Get Free Checklist</button>
                 </form>
@@ -224,6 +222,7 @@
     <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 
 <script src="js/app.js"></script>
+<script src="js/track.js"></script>
 <script src="js/chat-widget.js"></script>
 </body>
 </html>
