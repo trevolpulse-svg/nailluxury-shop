@@ -1,0 +1,38 @@
+name: Weekly article writer
+
+on:
+  schedule:
+    # Mondays at 09:00 UTC. Edit this to change the day/time.
+    - cron: '0 9 * * 1'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  write-article:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate and validate article
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+        run: node scripts/write-article.mjs
+
+      - name: Commit if a new article was published
+        run: |
+          git config user.name "nailluxury-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if ! git diff --quiet -- data/articles.json data/products.json data/article-rotation.json; then
+            git add data/articles.json data/products.json data/article-rotation.json
+            git commit -m "Auto: new article"
+            git push
+          else
+            echo "No changes to commit."
+          fi
