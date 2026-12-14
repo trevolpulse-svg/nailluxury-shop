@@ -1,19 +1,19 @@
 // Handles the "Free Nail Care Checklist" signup form.
-// Stores the email in Netlify Blobs (so you have a subscriber list) and returns the
-// checklist content itself, built only from the real product catalog - no invented
-// specs or prices. The front end shows this inside the chat widget immediately.
-//
-// Note: this does NOT send an email. Netlify Blobs can store data but can't send mail.
-// If you want an actual "check your inbox" experience, this function is the place to
-// call an email provider (e.g. Resend, Postmark) once you have an API key for one -
-// ask and this can be wired in without changing the front end.
+// - Always stores the email in Netlify Blobs (your own subscriber list + stats).
+// - Always returns the checklist so the chat widget can show it immediately.
+// - If Gmail is configured (GMAIL_USER + GMAIL_APP_PASSWORD), also sends a real
+//   welcome email with the checklist, from your own Gmail account. If it isn't
+//   configured yet, this degrades gracefully: no email is sent, but the site
+//   keeps working and the chat still delivers the checklist.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { store, increment, today } from './_blobs.mjs';
+import { mailerConfigured, sendMail, unsubscribeUrl } from './_mailer.mjs';
 
 const moduleDir = path.dirname(fileURLToPath(import.meta.url));
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const SITE_URL = 'https://nailluxury-shop.netlify.app';
 
 let PRODUCTS = [];
 try {
@@ -33,7 +33,6 @@ const ROUTINE_STEPS = [
 ];
 
 function pickTopProducts(n = 10) {
-  // One or two per category for variety, favoring ones with a listed price.
   const byCat = {};
   for (const p of PRODUCTS) (byCat[p.category] ||= []).push(p);
   const picks = [];
@@ -47,6 +46,24 @@ function pickTopProducts(n = 10) {
     if (cats.every((c) => !byCat[c].length)) break;
   }
   return picks.slice(0, n).map((p) => ({ name: p.name, price: p.price, url: p.affiliateUrl }));
+}
+
+function checklistEmailHtml(checklist, email) {
+  const steps = checklist.routineSteps.map((s) => `<li>${s}</li>`).join('');
+  const products = checklist.products
+    .map((p) => `<li><a href="${p.url}">${p.name}</a>${p.price != null ? ` - \u2248$${Number(p.price).toFixed(2)}` : ''}</li>`)
+    .join('');
+  return `
+    <div style="font-family:Arial,sans-serif;max-width:520px;margin:0 auto;color:#333">
+      <h2 style="color:#d4356b">Your free nail care checklist \ud83d\udc85</h2>
+      <p>Here's your step-by-step at-home routine:</p>
+      <ol>${steps}</ol>
+      <p><strong>Top picks to try:</strong></p>
+      <ol>${products}</ol>
+      <p style="font-size:13px;color:#777">Prices are approximate - check Amazon for the current price. As an Amazon Associate, NailLuxury earns from qualifying purchases.</p>
+      <p style="font-size:13px;color:#777">You'll get an email from us roughly once a week with new tips and picks. <a href="${unsubscribeUrl(SITE_URL, email)}">Unsubscribe anytime</a>.</p>
+      <p style="font-size:12px;color:#999">NailLuxury - <a href="${SITE_URL}">${SITE_URL}</a></p>
+    </div>`;
 }
 
 export default async (req) => {
@@ -68,20 +85,35 @@ export default async (req) => {
 
   try {
     const subscribers = store('subscribers');
-    const key = email;
-    const already = await subscribers.get(key);
-    if (!already) {
-      await subscribers.setJSON(key, { email, subscribedAt: new Date().toISOString(), source: 'checklist-form' });
+    const existing = await subscribers.get(email, { type: 'json' });
+    if (!existing) {
+      await subscribers.setJSON(email, { email, subscribedAt: new Date().toISOString(), source: 'checklist-form', unsubscribed: false });
       await increment('stats', 'subscribers_total');
       await increment('stats', `subscribers:${today()}`);
+    } else if (existing.unsubscribed) {
+      // They're signing up again after unsubscribing - honor the new opt-in.
+      await subscribers.setJSON(email, { ...existing, unsubscribed: false, resubscribedAt: new Date().toISOString() });
     }
   } catch (e) {
     console.error('subscribe: failed to store email', e);
     // Still return the checklist - a storage hiccup shouldn't block the user from getting value.
   }
 
+  const checklist = { routineSteps: ROUTINE_STEPS, products: pickTopProducts(10) };
+  let emailSent = false;
+
+  if (mailerConfigured()) {
+    try {
+      await sendMail({ to: email, subject: 'Your free NailLuxury checklist \ud83d\udc85', html: checklistEmailHtml(checklist, email) });
+      emailSent = true;
+    } catch (e) {
+      console.error('subscribe: email send failed', e);
+      // Fall through - the chat widget still shows the checklist either way.
+    }
+  }
+
   return new Response(
-    JSON.stringify({ ok: true, checklist: { routineSteps: ROUTINE_STEPS, products: pickTopProducts(10) } }),
+    JSON.stringify({ ok: true, checklist, emailSent }),
     { status: 200, headers: { 'Content-Type': 'application/json' } }
   );
 };
