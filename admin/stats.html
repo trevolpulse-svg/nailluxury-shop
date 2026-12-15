@@ -19,6 +19,10 @@
   th, td { padding: 4px 8px; text-align: right; border-bottom: 1px solid #ccc3; }
   th:first-child, td:first-child { text-align: left; }
   #error { color: #c0392b; }
+  h2 { font-size: 1.05rem; margin-top: 2.5rem; }
+  .status-active { color: #2e8b57; }
+  .status-unsub { color: #999; }
+  #subFilter { margin-bottom: 0.75rem; }
 </style>
 </head>
 <body>
@@ -30,6 +34,10 @@
 <p id="error"></p>
 <div class="cards" id="cards"></div>
 <table id="table"></table>
+
+<h2>Subscribers (<span id="subCount">0</span>)</h2>
+<label id="subFilter"><input type="checkbox" id="hideUnsub"> Hide unsubscribed</label>
+<table id="subTable"></table>
 
 <script>
 (function () {
@@ -49,7 +57,32 @@
       render(data);
     } catch (e) {
       document.getElementById('error').textContent = 'Could not load stats.';
+      return;
     }
+
+    try {
+      const res = await fetch('/.netlify/functions/subscribers?key=' + encodeURIComponent(key));
+      const data = await res.json();
+      if (res.ok) { lastSubscribers = data.subscribers || []; renderSubscribers(); }
+    } catch (e) { /* non-critical for the main stats view */ }
+  }
+
+  let lastSubscribers = [];
+
+  function renderSubscribers() {
+    const hideUnsub = document.getElementById('hideUnsub').checked;
+    const rows = lastSubscribers.filter((s) => !hideUnsub || !s.unsubscribed);
+    document.getElementById('subCount').textContent =
+      `${lastSubscribers.filter((s) => !s.unsubscribed).length} active / ${lastSubscribers.length} total`;
+    const subTable = document.getElementById('subTable');
+    const body = rows.map((s) => {
+      const date = s.subscribedAt ? new Date(s.subscribedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }) : '-';
+      const status = s.unsubscribed
+        ? `<span class="status-unsub">Unsubscribed</span>`
+        : `<span class="status-active">Active</span>`;
+      return `<tr><td>${s.email}</td><td>${date}</td><td>${status}</td></tr>`;
+    }).join('');
+    subTable.innerHTML = `<tr><th>Email</th><th>Subscribed</th><th>Status</th></tr>${body || '<tr><td colspan="3">No subscribers yet.</td></tr>'}`;
   }
 
   function render(data) {
@@ -67,6 +100,7 @@
 
   document.getElementById('load').addEventListener('click', load);
   keyInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') load(); });
+  document.getElementById('hideUnsub').addEventListener('change', renderSubscribers);
   if (saved) load();
 })();
 </script>
